@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import "tailwindcss";
+
+
+/* Global Style Start */
+
+
+body {
+    font-family: "Cairo", sans-serif;
+}
+
+
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+.text-primary {
+  color: var(--light-brown);
+}
+.heading {
+  text-align: center;
+}
+.heading span {
+  font-size: 18px;
+}
+.heading h2 {
+    font-size: 40px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+
+/* Global Style End */
+
+
+/* Hero style */
+.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  background-color: var(--light-brown);
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 30px;
+  transition: all .3s ease;
+
+}
+.btn i {
+  margin-left: 5px;
+}
+.btn:hover {
+  background-color: var(--dark-grey);
+}
+
+
+/* End Hero Style */
+
+
+
+
