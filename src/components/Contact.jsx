@@ -21,7 +21,7 @@ export default function Contact() {
                 </div>
             </div>
             <div className="mx-auto">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3572.529257779633!2d50.10878876071207!3d26.43866367702917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49fc647d313b29%3A0x9e946b51276a40b0!2z2LPZiNmK2LMg2KXZhtiq2LHZhtin2LTZitmI2YbYp9mEINmB2YbYr9mCINin2YTYrdmF2LHYpyAtINin2YTYr9mF2KfZhQ!5e0!3m2!1sar!2seg!4v1796254190745!5m2!1sar!2seg" width="600" height="450" allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d446.5678186645681!2d50.10621652220238!3d26.4382349762394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sar!2seg!4v1796508967694!5m2!1sar!2seg" width="600" height="450" allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
             </div>
             </div>
         </div>

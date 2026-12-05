@@ -1,50 +1,10 @@
 import logo from "../assets/roqi-logo.jpg"
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function Footer() {
     return (
-//         <footer id="footer">
-//     <div class="footer-top">
-//       <div class="container">
-//         <div class="row">
 
-//           <div class="col">
-//             <h3>عنا</h3>
-//             <p>مؤسسة رقي الأبداع للأثاث المكتبي متخصص في تصنيع وتجهيز المكاتب والشركات بأحدث تصميمات الأثاث المكتبي، مع جودة تصنيع عالية وإمكانية تنفيذ المقاسات الخاصة.</p>
-//             <ul>
-//               <li><i class="fa-solid fa-location-dot"></i> العنوان : Qena Egypt</li>
-//               <li><i class="fa-solid fa-envelope"></i> Email : omarbakrabdallah.181993@gmail.com</li>
-//               <li><i class="fa-solid fa-phone"></i> Phone : 0123456789</li>
-//             </ul>
-//           </div>
-
-//           <div class="col">
-//             <h3>Quick Links</h3>
-//             <ul>
-//               <li><a href="#home"></a>Home</li>
-//               <li><a href="#about"></a>About</li>
-//               <li><a href="#menu"></a>Menu</li>
-//               <li><a href="#testimonials"></a>Testimonials</li>
-//               <li><a href="#contact"></a>Contact</li>
-//             </ul>
-//           </div>
-
-//           <div class="col">
-//             <h3>Follow Us On</h3>
-//             <ul>
-//               <li><a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a></li>
-//               <li><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
-//               <li><a href="#"><i class="fa-brands fa-tiktok"></i> Tiktok</a></li>
-              
-//             </ul>
-//           </div>
-//         </div>
-//       </div>
-//     </div>
-//     <div class="copyright">
-//       <p>&copy; All Rights Reserved | Created by <strong class="text-primary">Omar Bakr Abdallah</strong></p>
-//     </div>
-//   </footer>
-  <footer className="px-6 md:px-16 lg:px-24 xl:px-32">
+    <footer className="px-6 md:px-16 lg:px-24 xl:px-32">
     <div className="flex flex-col md:flex-row items-start justify-between gap-10 py-10 border-b border-gray-500/30 text-gray-500">
         <div>
             <img className="w-34 md:w-32" src={logo} alt="dummyLogoColored" />
@@ -79,8 +39,11 @@ export default function Footer() {
                 <ul className="text-sm space-y-1">
                     <li><a href="#" className="hover:underline transition">Instagram</a></li>
                     <li><a href="#" className="hover:underline transition">Twitter</a></li>
-                    <li><a href="#" className="hover:underline transition">Facebook</a></li>
-                    <li><a href="#" className="hover:underline transition">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=61577049592619" className="hover:underline transition">Facebook</a></li>
+                    <li><button className="bg-green-600 text-white px-4 py-2 rounded-lg">
+                        <h2 className="inline-block">3121 380 58 996+</h2>
+                        <FaWhatsapp className="inline-block ml-2 w-10 h-10" />
+                    </button></li>
                 </ul>
             </div>
         </div>

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Logo from "../assets/roqi-logo.jpg";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -25,6 +26,11 @@ export default function Header() {
             <a href="#contact">تواصل معنا</a>
           </li>
         </ul>
+        <button className="hidden md:block bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-primary-dark transition">
+          <h2 className="inline-block">3121 380 58 996+</h2>
+          <FaWhatsapp className="inline-block ml-2 w-10 h-10" />
+        </button>
+
 
         <button
           onClick={() => setIsOpen(!isOpen)}
@@ -60,7 +66,14 @@ export default function Header() {
               <li>
                 <a href="#contact">تواصل معنا</a>
               </li>
+              <li>
+                <button className="md:block bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-primary-dark transition">
+                  <h2 className="inline-block">3121 380 58 996+</h2>
+                  <FaWhatsapp className="inline-block ml-2 w-10 h-10" />
+                </button>
+              </li>
             </ul>
+            
           </div>
         )}
       </nav>

@@ -12,7 +12,7 @@ export default function Hero() {
                     <h1 className="text-[80px] mt-5 mb-5 loading-5 text-[#333]">مزيج بين الراحة
       والتصاميم العصرية</h1>
                     <p className="text-xl loading-[3px]">الجودة والدقة من اهم اولويات الحلو جروب التي نضمن توافرها لعملائنا على أعلى مستوى بتصميمات عصرية ولهذا السبب نعد من أهم صناع الأثاث المكتبي في المملكة لأننا نسعى لتقديم افضل اثاث مكتبي بأعلى جودة ليتلاْم مع روح مكتبك ويطغى عليه لمساتك الخاصة لتوفير بيئة عمل لا مثيل لها.</p>
-                    <a href="#" className="bg-[#c7a17a] text-center inline-block mt-8 text-white pt-3.75 pb-3.75 pr-6.25 pl-6.25 rounded-4xl hover:transition-all hover:bg-[#333]">اكتشف المزيد</a>
+                    <a href="#" className="bg-[#c7a17a] text-center inline-block mt-8 text-white pt-3.75 pb-3.75 pr-6.25 pl-6.25 rounded-4xl hover:transition-all hover:bg-[#333] ">اكتشف المزيد</a>
                   </div>
             </div>
         </div>
