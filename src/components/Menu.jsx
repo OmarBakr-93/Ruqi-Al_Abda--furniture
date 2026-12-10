@@ -22,7 +22,7 @@ export default function Menu() {
                         <img src={product_1} alt="classic-disk" className="w-37.5 ml-2.5"  />
                             <div className="ml-5 flex flex-col justify-around items-center">
                                 <h3 className="mb-3.75 text-[20px]">مكتب مدير مودرن</h3>
-                                <p className="leading-[1.6] text-[15px]">مكتب مدير مودرن مستقيم بطول 160 سم من خشب ملامين، بوحدتين تخزين جانبيتين (3 أدراج + دلفة واحدة) ويأتي مع ترابيزة ضيافة مطابقة للتصميم.</p>
+                                <p className="leading-[1.6] text-[15px]">طقم مكتب كامل مقاس 200 سم و متوفر 240سم</p>
                             </div>
                     </div>
 
@@ -30,7 +30,7 @@ export default function Menu() {
                         <img src={product_2} alt="chair" className="w-37.5 ml-2.5" />
                         <div className="ml-5 flex flex-col justify-around items-center">
                                     <h3 className="mb-3.75 text-[20px]">مكتب مودرن</h3>
-                                    <p className="leading-[1.6] text-[15px]">مكتب مدير مودرن بطول 200 سم من خشب الملامين، بتصميم مستقيم مع سايد جانبي يضم وحدة أدراج وخزنة بدلفتين، ومخرج أسلاك مدمج. مناسب للمكاتب التنفيذية والإدارية.</p>
+                                    <p className="leading-[1.6] text-[15px]">طقم مكتب كامل مقاس 180سم</p>
                         </div>
                     </div>
 
